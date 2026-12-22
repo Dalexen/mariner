@@ -1,0 +1,10 @@
+# Maps chrome://mariner/content/ to the window document and its script.
+content mariner chrome/content/
+# Supplies the chrome://branding/ package that Gecko's own pages ask for.
+content branding chrome/branding/content/ contentaccessible=yes
+# Supplies the older .properties flavour of the same brand strings.
+locale branding en-US chrome/branding/locale/
+# Exposes the start page to ordinary, sandboxed web content processes.
+resource mariner-home home/ contentaccessible=yes
+# Lets the sandboxed page processes load the page helpers, which web pages themselves cannot reach.
+resource mariner ./

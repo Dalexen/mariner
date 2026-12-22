@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- What macOS needs to know about Mariner. build-app.sh fills in the parts in capital letters. -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Everything below is one list of names and values. -->
+<plist version="1.0">
+<!-- The list begins. -->
+<dict>
+  <!-- The program file in Contents/MacOS. -->
+  <key>CFBundleExecutable</key><string>Mariner</string>
+  <!-- The icon file in Contents/Resources. -->
+  <key>CFBundleIconFile</key><string>Mariner</string>
+  <!-- The app's unique name. -->
+  <key>CFBundleIdentifier</key><string>browser.mariner.navigator</string>
+  <!-- The version of this file's format. -->
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <!-- The name in the menu bar. -->
+  <key>CFBundleName</key><string>Mariner</string>
+  <!-- An app, not a plug-in. -->
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <!-- The version that users see. -->
+  <key>CFBundleShortVersionString</key><string>@VERSION@</string>
+  <!-- The version that macOS compares. -->
+  <key>CFBundleVersion</key><string>@VERSION@</string>
+  <!-- Lets macOS offer Mariner as the default browser. -->
+  <key>CFBundleURLTypes</key>
+  <!-- One entry for each kind. -->
+  <array>
+    <!-- Web addresses. -->
+    <dict><key>CFBundleURLName</key><string>Web address</string><key>CFBundleURLSchemes</key><array><string>http</string><string>https</string></array></dict>
+  </array>
+  <!-- The files that Mariner can open. -->
+  <key>CFBundleDocumentTypes</key>
+  <!-- One entry for each kind. -->
+  <array>
+    <!-- Saved web pages. -->
+    <dict><key>CFBundleTypeName</key><string>Web page</string><key>CFBundleTypeRole</key><string>Viewer</string><key>LSItemContentTypes</key><array><string>public.html</string><string>public.xhtml</string></array></dict>
+    <!-- PDF documents, which Gecko can show. -->
+    <dict><key>CFBundleTypeName</key><string>PDF document</string><key>CFBundleTypeRole</key><string>Viewer</string><key>LSHandlerRank</key><string>Alternate</string><key>LSItemContentTypes</key><array><string>com.adobe.pdf</string></array></dict>
+  </array>
+  <!-- The kind of app, for Launchpad. -->
+  <key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+  <!-- The oldest macOS that works. -->
+  <key>LSMinimumSystemVersion</key><string>12.0</string>
+  <!-- The address behind Help > Mariner on GitHub. -->
+  <key>MarinerProjectURL</key><string>@PROJECT_URL@</string>
+  <!-- Sharp on Retina displays. -->
+  <key>NSHighResolutionCapable</key><true/>
+  <!-- Shown when a site wants to know where you are. -->
+  <key>NSLocationUsageDescription</key><string>A website that you allowed wants to know your location.</string>
+  <!-- Gecko's own application class, which its event loop needs. -->
+  <key>NSPrincipalClass</key><string>GeckoNSApplication</string>
+  <!-- Lets the Mac use its power-saving graphics chip. -->
+  <key>NSSupportsAutomaticGraphicsSwitching</key><true/>
+  <!-- Web pages may use plain HTTP; Gecko handles security itself. -->
+  <key>NSAppTransportSecurity</key><dict><key>NSAllowsArbitraryLoads</key><true/></dict>
+</dict>
+</plist>

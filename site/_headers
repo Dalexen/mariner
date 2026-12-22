@@ -1,0 +1,8 @@
+# Rules that Cloudflare Pages sends along with every file.
+/*
+  # Allows nothing but this site's own pictures and style.
+  Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  # Files are what their names say.
+  X-Content-Type-Options: nosniff
+  # Other sites do not learn where a visitor came from.
+  Referrer-Policy: no-referrer

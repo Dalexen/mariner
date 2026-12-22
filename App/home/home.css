@@ -1,0 +1,105 @@
+/* The colors, which match the Swift toolbars. */
+:root { /* Daytime. */
+  --paper: #f3f5f5; /* Behind the directory. */
+  --ink: #1d2628; /* Text. */
+  --teal: #00686b; /* Links. */
+  --line: #c3cbcd; /* Fine lines. */
+}
+/* The same colors for dark mode. */
+@media (prefers-color-scheme: dark) {
+  :root { /* Night time. */
+    --paper: #14191b; /* Behind the directory. */
+    --ink: #e6eced; /* Text. */
+    --teal: #6fd3d0; /* Links. */
+    --line: #343d40; /* Fine lines. */
+  }
+}
+/* The whole page. */
+body {
+  margin: 0; /* No gap at the edges. */
+  min-height: 100vh; /* Fills the window. */
+  background: var(--paper); /* See above. */
+  color: var(--ink); /* See above. */
+  font: 15px/1.5 system-ui, sans-serif; /* The Mac's own letters. */
+}
+/* The night scene. */
+header {
+  display: grid; /* One below the other. */
+  justify-items: center; /* In the middle. */
+  gap: 14px; /* Room between the parts. */
+  padding: 9vh 24px 12vh; /* More room below, for the horizon. */
+  background: radial-gradient(120% 60% at 50% 118%, #021a20 60%, #7fe0d4 60.4%, transparent 61%), linear-gradient(#05121f, #084049 60%, #1f8583); /* The sea in front of the sky. */
+  color: #fff; /* White on dark. */
+}
+/* The guiding star. */
+header svg {
+  width: 84px; /* About as big as the throbber. */
+  filter: drop-shadow(0 0 18px #9ff8); /* Its glow. */
+}
+/* The question. */
+h1 {
+  margin: 0; /* The grid makes the room. */
+  font: 400 clamp(30px, 5vw, 46px)/1.1 "New York", "Times New Roman", serif; /* The letters of the early Web, grown up. */
+}
+/* The search field and its button. */
+form {
+  display: flex; /* Side by side. */
+  width: min(560px, 100%); /* Not too wide. */
+  gap: 8px; /* Room between them. */
+}
+/* Both have the same height and corners. */
+input, button {
+  height: 42px; /* Easy to hit. */
+  border-radius: 6px; /* Slightly rounded. */
+  font: inherit; /* The page's letters. */
+  box-sizing: border-box; /* The border counts as part of the height. */
+}
+/* The field looks sunken. */
+input {
+  flex: 1; /* Takes the room that is left. */
+  padding: 0 14px; /* Room around the text. */
+  border: 1px solid; /* A fine edge. */
+  border-color: #04181c #6fa9a8 #6fa9a8 #04181c; /* Dark above, bright below. */
+  background: #fff; /* Paper. */
+  color: #1d2628; /* Ink. */
+}
+/* The button looks raised. */
+button {
+  padding: 0 20px; /* Room around the text. */
+  border: 1px solid; /* A fine edge. */
+  border-color: #fff #7d8a8d #7d8a8d #fff; /* Bright above, dark below. */
+  background: linear-gradient(#e4e7e8, #cfd4d6); /* Like the toolbars. */
+  color: #1d2628; /* Ink. */
+}
+/* While it is pressed, the light changes sides. */
+button:active {
+  border-color: #7d8a8d #fff #fff #7d8a8d; /* Dark above, bright below. */
+}
+/* The keyboard's position must be visible. */
+:focus-visible {
+  outline: 3px solid #f4b24c; /* The color of the comets. */
+  outline-offset: 2px; /* A little apart. */
+}
+/* The directory. */
+main {
+  display: grid; /* Columns. */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* As many as fit. */
+  gap: 12px 40px; /* Room between them. */
+  max-width: 900px; /* Not too wide. */
+  margin: 0 auto; /* In the middle. */
+  padding: 36px 24px; /* Away from the edges. */
+}
+/* The name of a column. */
+h2 {
+  margin: 0 0 6px; /* Close to its links. */
+  padding-bottom: 6px; /* Above the line. */
+  border-bottom: 1px solid var(--line); /* A fine line. */
+  font: 600 17px/1.3 "New York", "Times New Roman", serif; /* The same letters as the question. */
+}
+/* One link on each line. */
+main a {
+  display: block; /* The whole line. */
+  padding: 5px 0; /* Easy to hit. */
+  color: var(--teal); /* See above. */
+  text-underline-offset: 3px; /* Clear of the letters. */
+}

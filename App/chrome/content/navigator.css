@@ -1,0 +1,37 @@
+/* The window root carries the inset sizes that Swift sends. */
+#navigator {
+  --inset-top: 162px; /* Height of the Swift toolbars before Swift reports the real one. */
+  --inset-bottom: 26px; /* Height of the Swift status bar. */
+  margin: 0; /* No gap at the window's edges. */
+  background: Canvas; /* Follows light and dark mode while a page loads. */
+}
+/* The place for the window's red, yellow and green buttons. */
+#window-buttons {
+  position: fixed; /* Placed against the window itself. */
+  top: 12px; /* In the middle of the tab strip. */
+  left: 13px; /* As far from the side as from the top. */
+  width: 54px; /* Three buttons and two gaps. */
+  height: 16px; /* As high as a button. */
+  appearance: auto; /* Turns the next line on. */
+  -moz-default-appearance: -moz-window-button-box; /* Tells Gecko what the box is for. */
+}
+/* The stack of pages fills whatever the Swift bars leave free. */
+#pages {
+  position: fixed; /* Placed against the window itself. */
+  inset: var(--inset-top) 0 var(--inset-bottom) 0; /* Top, right, bottom, left. */
+  display: grid; /* A one-cell grid, so that pages overlap exactly. */
+  grid-template: 100% / 100%; /* That one cell takes all the room. */
+}
+/* Every page sits in the same cell. */
+#pages > browser {
+  grid-area: 1 / 1; /* The only cell there is. */
+  visibility: hidden; /* Hidden pages keep their size, so switching is instant. */
+}
+/* The chosen tab's page. */
+#pages > browser[selected] {
+  visibility: visible; /* The only page that is drawn. */
+}
+/* While a page is full screen, the Swift bars go away and so does their room. */
+#navigator[inDOMFullscreen] #pages {
+  inset: 0; /* The page covers the whole screen. */
+}

@@ -1,0 +1,7 @@
+# Everything that the scripts make.
+build/
+dist/
+.build/
+.swiftpm/
+# The Finder's notes.
+.DS_Store

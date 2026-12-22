@@ -1,0 +1,56 @@
+<!doctype html>
+<!-- Mariner's start page. It is a plain web page: no scripts, no tracking, no special rights. -->
+<html lang="en">
+<head> <!-- About the page. -->
+  <!-- Letters from every language. -->
+  <meta charset="utf-8">
+  <!-- Allows only this page's own style, and searches at one address. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src resource://mariner-home; form-action https://duckduckgo.com">
+  <!-- Works in light and in dark mode. -->
+  <meta name="color-scheme" content="light dark">
+  <!-- The text in the tab. -->
+  <title>Start Page</title>
+  <!-- The page's look. -->
+  <link rel="stylesheet" href="resource://mariner-home/home.css">
+</head>
+<body> <!-- The page itself. -->
+  <!-- The night scene, with the search field under the guiding star. -->
+  <header>
+    <!-- The emblem, drawn with the same shapes as the throbber. -->
+    <svg viewBox="-50 -50 100 100" aria-hidden="true"><path fill="#fff" d="M0-48 8-8 48 0 8 8 0 48-8 8-48 0-8-8Z"/><path fill="#8cc" d="M0 0 0-48 8-8ZM0 0 48 0 8 8ZM0 0 0 48-8 8ZM0 0-48 0-8-8Z"/></svg>
+    <!-- The page's one heading. -->
+    <h1>Where to?</h1>
+    <!-- Sends the words to DuckDuckGo. -->
+    <form action="https://duckduckgo.com/">
+      <!-- The words to look for. -->
+      <input name="q" type="search" aria-label="Search the Web" placeholder="Search the Web" required>
+      <!-- Starts the search. -->
+      <button>Search</button>
+    </form>
+  </header>
+  <!-- The directory, as portals used to have. -->
+  <main>
+    <!-- News of the day. -->
+    <section>
+      <h2>What&rsquo;s New</h2> <!-- The name of an old toolbar button. -->
+      <a href="https://en.wikipedia.org/wiki/Portal:Current_events">Current events</a> <!-- Collected by Wikipedia. -->
+      <a href="https://www.reuters.com/">Reuters</a> <!-- A news agency. -->
+      <a href="https://news.ycombinator.com/">Hacker News</a> <!-- Technology. -->
+    </section>
+    <!-- Things to enjoy. -->
+    <section>
+      <h2>What&rsquo;s Cool</h2> <!-- The other old toolbar button. -->
+      <a href="https://apod.nasa.gov/">Astronomy Picture of the Day</a> <!-- Online since 1995. -->
+      <a href="https://wiby.me/">Wiby, the small-web search</a> <!-- Finds simple pages. -->
+      <a href="https://neocities.org/browse">Neocities</a> <!-- Personal home pages. -->
+    </section>
+    <!-- Things to look up. -->
+    <section>
+      <h2>Look It Up</h2> <!-- Works of reference. -->
+      <a href="https://www.wikipedia.org/">Wikipedia</a> <!-- The encyclopedia. -->
+      <a href="https://archive.org/">Internet Archive</a> <!-- Old pages and books. -->
+      <a href="https://www.openstreetmap.org/">OpenStreetMap</a> <!-- Maps. -->
+    </section>
+  </main>
+</body>
+</html>

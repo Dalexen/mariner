@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!-- The one window document. It holds web pages only: every visible control is Swift. -->
+<?xml-stylesheet href="chrome://global/skin/global.css"?>
+<!-- Mariner's layout rules, which leave room for the Swift toolbars. -->
+<?xml-stylesheet href="chrome://mariner/content/navigator.css"?>
+<!-- customtitlebar lets the Swift tab strip share the title bar; persist remembers the frame. -->
+<window id="navigator" xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul" windowtype="navigator:browser" customtitlebar="true" title="Mariner" width="1240" height="820" screenX="80" screenY="60" persist="screenX screenY width height sizemode">
+  <!-- Defines Gecko's built-in elements, including <browser>. -->
+  <script src="chrome://global/content/customElements.js"/>
+  <!-- Mariner's tab engine and the bridge to Swift. -->
+  <script src="chrome://mariner/content/navigator.js"/>
+  <!-- Gecko puts the window's red, yellow and green buttons where this box is. -->
+  <box id="window-buttons"/>
+  <!-- Every tab's page is stacked here, and only the chosen one is visible. -->
+  <box id="pages"/>
+  <!-- Popups that Gecko fills in and places by itself. -->
+  <popupset>
+    <!-- Shows an element's title text when the pointer rests on it. -->
+    <tooltip id="page-tooltip"/>
+    <!-- Lists earlier entries under a web form field. -->
+    <panel is="autocomplete-richlistbox-popup" type="autocomplete-richlistbox" id="PopupAutoComplete" role="group" noautofocus="true" hidden="true" overflowpadding="4" norolluponanchor="true" nomaxresults="true"/>
+  </popupset>
+</window>

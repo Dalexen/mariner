@@ -1,0 +1,142 @@
+/* The colors of the browser's own toolbars. */
+:root {
+  --paper: #f3f5f5; /* Behind the text. */
+  --ink: #1d2628; /* Text. */
+  --teal: #00686b; /* Links. */
+  --line: #c3cbcd; /* Fine lines. */
+  color-scheme: light dark; /* Follows the visitor's choice. */
+}
+/* The same colors at night. */
+@media (prefers-color-scheme: dark) {
+  :root { /* Night time. */
+    --paper: #14191b; /* Behind the text. */
+    --ink: #e6eced; /* Text. */
+    --teal: #6fd3d0; /* Links. */
+    --line: #343d40; /* Fine lines. */
+  }
+}
+/* The whole page. */
+body {
+  margin: 0; /* Up to the edges. */
+  background: var(--paper); /* See above. */
+  color: var(--ink); /* See above. */
+  font: 17px/1.6 system-ui, sans-serif; /* The visitor's own letters. */
+}
+/* The night scene. */
+header {
+  display: grid; /* One below the other. */
+  justify-items: center; /* In the middle. */
+  gap: 16px; /* Room between the parts. */
+  padding: 72px 24px 210px; /* More room below, where the picture overlaps. */
+  background: radial-gradient(120% 60% at 50% 112%, #021a20 60%, #7fe0d4 60.4%, transparent 61%), linear-gradient(#05121f, #084049 60%, #1f8583); /* The sea in front of the sky. */
+  color: #fff; /* White on dark. */
+  text-align: center; /* Like a title page. */
+}
+/* The guiding star. */
+header svg {
+  width: 96px; /* The center of the scene. */
+  filter: drop-shadow(0 0 18px #9ff8); /* Its glow. */
+}
+/* No extra room; the grid makes it. */
+header h1, header p {
+  margin: 0; /* See above. */
+}
+/* The name. */
+h1 {
+  font: 400 clamp(48px, 9vw, 84px)/1 "New York", "Times New Roman", serif; /* The letters of the early Web, grown up. */
+}
+/* The promise. */
+.lead {
+  max-width: 32em; /* Two lines at most. */
+  font-size: clamp(18px, 2.4vw, 22px); /* Larger than the rest. */
+  text-wrap: balance; /* Lines of the same length. */
+}
+/* The two buttons. */
+.downloads {
+  display: flex; /* Side by side. */
+  flex-wrap: wrap; /* Below each other on a phone. */
+  justify-content: center; /* In the middle. */
+  gap: 12px; /* Room between them. */
+}
+/* A raised button, like those in the toolbars. */
+.button {
+  padding: 10px 22px; /* Easy to hit. */
+  border: 1px solid; /* A fine edge. */
+  border-color: #fff #7d8a8d #7d8a8d #fff; /* Bright above, dark below. */
+  border-radius: 6px; /* Slightly rounded. */
+  background: linear-gradient(#f0f2f3, #cfd4d6); /* Like the toolbars. */
+  color: #1d2628; /* Ink. */
+  font-weight: 600; /* The main thing on the page. */
+  text-decoration: none; /* It looks like a button already. */
+}
+/* While it is pressed, the light changes sides. */
+.button:active {
+  border-color: #7d8a8d #fff #fff #7d8a8d; /* Dark above, bright below. */
+}
+/* The size of the file. */
+.button small {
+  display: block; /* On a line of its own. */
+  font-weight: 400; /* Less important. */
+}
+/* The line below the buttons. */
+.fine {
+  font-size: 15px; /* Smaller. */
+}
+/* Links on the dark sky. */
+.fine a {
+  color: #fff; /* Like the text around it. */
+}
+/* The keyboard's position must be visible. */
+:focus-visible {
+  outline: 3px solid #f4b24c; /* The color of the comets. */
+  outline-offset: 2px; /* A little apart. */
+}
+/* The content. */
+main {
+  max-width: 1000px; /* Not too wide. */
+  margin: -160px auto 0; /* The picture rises out of the sea. */
+  padding: 0 24px 48px; /* Away from the edges. */
+}
+/* A picture of the app. */
+.window {
+  display: block; /* On a line of its own. */
+  width: 100%; /* As wide as the content. */
+  height: auto; /* Keeps its shape. */
+  border-radius: 10px; /* Like a Mac window. */
+  box-shadow: 0 20px 60px #0007; /* Floats above the page. */
+}
+/* A chapter. */
+section {
+  max-width: 44em; /* Easy to read. */
+  margin: 56px 0; /* Room above and below. */
+}
+/* Three stories side by side. */
+.columns {
+  display: grid; /* Columns. */
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); /* As many as fit. */
+  gap: 8px 40px; /* Room between them. */
+  max-width: none; /* The whole width. */
+}
+/* The name of a chapter. */
+h2 {
+  margin: 0 0 10px; /* Close to its text. */
+  padding-bottom: 6px; /* Above the line. */
+  border-bottom: 1px solid var(--line); /* A fine line. */
+  font: 600 22px/1.3 "New York", "Times New Roman", serif; /* The same letters as the name. */
+}
+/* The entries of a list. */
+li {
+  margin: 8px 0; /* Room between them. */
+}
+/* Links in the text. */
+main a, footer a {
+  color: var(--teal); /* See above. */
+  text-underline-offset: 3px; /* Clear of the letters. */
+}
+/* The small print. */
+footer {
+  padding: 24px; /* Away from the edges. */
+  border-top: 1px solid var(--line); /* A fine line. */
+  font-size: 14px; /* Smaller. */
+  text-align: center; /* In the middle. */
+}

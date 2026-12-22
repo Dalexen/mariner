@@ -1,0 +1,95 @@
+<!doctype html>
+<!-- Mariner's website. One page, no scripts, no cookies. -->
+<html lang="en">
+<head> <!-- About the page. -->
+  <!-- Letters from every language. -->
+  <meta charset="utf-8">
+  <!-- Fits phones as well. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The text in the tab. -->
+  <title>Mariner: the browser Netscape might have become</title>
+  <!-- The text in search results. -->
+  <meta name="description" content="A web browser for the Mac with Firefox’s engine inside and a native Swift interface, drawn as if the 1990s had never ended.">
+  <!-- The title in a shared link. -->
+  <meta property="og:title" content="Mariner">
+  <!-- The text in a shared link. -->
+  <meta property="og:description" content="The browser Netscape might have become. For Apple silicon and Intel Macs.">
+  <!-- The picture in a shared link. -->
+  <meta property="og:image" content="https://mariner-browser.pages.dev/images/start.png">
+  <!-- The icon in the tab. -->
+  <link rel="icon" href="images/icon.png">
+  <!-- The page's look. -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body> <!-- The page itself. -->
+  <!-- The night scene with the name, the promise and the downloads. -->
+  <header>
+    <!-- The emblem. -->
+    <svg viewBox="-50 -50 100 100" aria-hidden="true"><path fill="#fff" d="M0-48 8-8 48 0 8 8 0 48-8 8-48 0-8-8Z"/><path fill="#8cc" d="M0 0 0-48 8-8ZM0 0 48 0 8 8ZM0 0 0 48-8 8ZM0 0-48 0-8-8Z"/></svg>
+    <!-- The name. -->
+    <h1>Mariner</h1>
+    <!-- The promise. -->
+    <p class="lead">The browser Netscape might have become. Firefox’s engine inside, native Swift outside.</p>
+    <!-- One button for each kind of Mac. -->
+    <p class="downloads">
+      <!-- For new Macs. -->
+      <a class="button" href="https://github.com/Dalexen/mariner/releases/download/v1.0.0/Mariner-1.0.0-Apple-Silicon.zip">Download for Apple silicon <small>M1 or later, 92 MB</small></a>
+      <!-- For older Macs. -->
+      <a class="button" href="https://github.com/Dalexen/mariner/releases/download/v1.0.0/Mariner-1.0.0-Intel.zip">Download for Intel <small>101 MB</small></a>
+    </p>
+    <!-- What the Mac needs, and where the code is. -->
+    <p class="fine">Free. For macOS 14 or later. <a href="https://github.com/Dalexen/mariner">Read the source on GitHub</a></p>
+  </header>
+  <!-- The content. -->
+  <main>
+    <!-- The app itself, on the page where the Web began. -->
+    <img class="window" src="images/page.png" width="1240" height="820" alt="Mariner showing the first website, with large toolbar buttons, bookmarks below the location field and a star emblem at the top right.">
+    <!-- What is special about it. -->
+    <section class="columns">
+      <!-- The look. -->
+      <div>
+        <h2>Buttons you can read</h2> <!-- Its name. -->
+        <p>Back, Forward, Reload, Home: each with its name below. Toolbars fold away with a click on their grip. Comets cross the sky while a page loads, and the status bar says what it is waiting for.</p> <!-- Its story. -->
+      </div>
+      <!-- The engine. -->
+      <div>
+        <h2>Today’s Web</h2> <!-- Its name. -->
+        <p>Gecko draws the pages, taken from Firefox ESR 153. Each site gets a sandboxed process and a cookie jar of its own. Known trackers are blocked, and Mariner sends no telemetry.</p> <!-- Its story. -->
+      </div>
+      <!-- The interface. -->
+      <div>
+        <h2>A real Mac app</h2> <!-- Its name. -->
+        <p>Tabs, menus, sheets and the Library are SwiftUI and AppKit, with VoiceOver names on every control. There is a native build for each processor.</p> <!-- Its story. -->
+      </div>
+    </section>
+    <!-- The dark look. -->
+    <img class="window" src="images/dark.png" width="1240" height="820" loading="lazy" alt="Mariner in dark mode, showing its start page with a search field below a guiding star.">
+    <!-- The first launch, which macOS makes harder. -->
+    <section>
+      <h2>The first launch</h2> <!-- Its name. -->
+      <p>Mariner has no Apple developer certificate, so macOS blocks it at first. You only do this once:</p> <!-- Why. -->
+      <!-- What to do. -->
+      <ol>
+        <li>Unzip the file and move Mariner to your Applications folder.</li> <!-- First. -->
+        <li>Open it. When macOS says it could not verify the app, click <b>Done</b>.</li> <!-- Second. -->
+        <li>Open <b>System Settings → Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>.</li> <!-- Third. -->
+      </ol>
+    </section>
+    <!-- What people should know before they rely on it. -->
+    <section>
+      <h2>Know before you sail</h2> <!-- Its name. -->
+      <!-- The gaps. -->
+      <ul>
+        <li><b>It does not update itself.</b> Engine security fixes arrive only with a new release, so keep another browser for banking and everyday use.</li> <!-- The most important one. -->
+        <li>It does not warn about known phishing sites.</li> <!-- Safe Browsing is off. -->
+        <li>Extensions, saved passwords, video calls and copy-protected streaming are missing.</li> <!-- Not built. -->
+        <li>The Apple silicon build has not been run on Apple silicon yet. The Intel build passes every test. <a href="https://github.com/Dalexen/mariner/issues">Tell us how it goes</a>.</li> <!-- Not tested. -->
+      </ul>
+    </section>
+  </main>
+  <!-- The small print. -->
+  <footer>
+    <p>Mariner is an independent open source project under the <a href="https://github.com/Dalexen/mariner/blob/main/LICENSE">Mozilla Public License 2.0</a>. It is not affiliated with, or endorsed by, Mozilla, Netscape or Yahoo.</p> <!-- Who it does not belong to. -->
+  </footer>
+</body>
+</html>
